@@ -27,7 +27,7 @@ The methods were chosen to follow the original paper's methods as closely as pos
 ### Looking at and poking the data
 
 ### Quality check & Trimming
-An analysis in **FastQC** will be done to check the quality of the reads. The trimming will be done by **scythe** [6] for adaptors and **sickle** [7] for low quality reads. Two of the two RNA and two DNA reads are already trimmed, hopefully, FastQC will tell which ones are. 
+An analysis in **FastQC** will be done to check the quality of the reads. The trimming will be done by **scythe** [6] for adapters [13] and **sickle** [7] for low quality reads. Two of the two RNA and two DNA reads are already trimmed, hopefully, FastQC will tell which ones are. 
 
 Automated DNA sequencers occasionally produce poor quality reads, particularly near the sequencing primer site, and toward the end of longer sequence runs. [2][3][5]
 
@@ -111,3 +111,7 @@ J Thrash-Kiley Seitz-Brett Baker-Ben Temperton-Lauren Gillies-Nancy Rabalais-Ber
 [10] https://i.cs.hku.hk/~alse/hkubrg/projects/idba_ud/
 
 [11] https://www.mun.ca/biology/scarr/Tetranucleotide_Hypothesis.html
+
+[12] 
+
+[13] http://bioinformatics.cvr.ac.uk/blog/illumina-adapter-and-primer-sequences/
