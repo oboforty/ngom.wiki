@@ -27,17 +27,18 @@ The methods were chosen to follow the original paper's methods as closely as pos
 ### Looking at and poking the data
 
 ### Quality check & Trimming
-An analysis in FastQC will be done to check the quality of the reads. The trimming will be done by scythe [6] for adaptors and sickle [7] for low quality reads. Two of the two RNA and two DNA reads are already trimmed, hopefully, FastQC will tell which ones are. 
+An analysis in **FastQC** will be done to check the quality of the reads. The trimming will be done by **scythe** [6] for adaptors and **sickle** [7] for low quality reads. Two of the two RNA and two DNA reads are already trimmed, hopefully, FastQC will tell which ones are. 
 
 Automated DNA sequencers occasionally produce poor quality reads, particularly near the sequencing primer site, and toward the end of longer sequence runs. [2][3][5]
 
-Since DNA sequencers produce poor quality reads particularly near the sequencing primer site, and toward the end of longer sequence runs [4], a simple gene find will be done using EMBOSS: getorf. Then the poor quality sites will be compared to the locations of promoters. [9]
+Since DNA sequencers produce poor quality reads particularly near the sequencing primer site, and toward the end of longer sequence runs [4], a simple gene find will be done using **EMBOSS: getorf**. Then the poor quality sites will be compared to the locations of promoters. [9]
 
 
-## Assembly
+## Assembly and binning
+*week 1 and 2*
 
 ### Assembly
-IDBA-UD [10] ( De Bruijn Graph assembly) will be used for assembly. 
+**IDBA-UD** [10] ( De Bruijn Graph assembly) will be used for assembly. 
 
 * The original assembly was done at SuperMikeII cluster in Louisiana State University with 1TB RAM and 40-cores.
 * Uppsala University's UPPMAX <<??>> cluster has ... etc
@@ -58,6 +59,34 @@ genomes, of which 20 genomes were assigned to lineages with uncultivated represe
 CheckM, ribosomal protein trees, and 16S rRNA gene sequences (below)
 ```
 
+### Alternative
+Alternatively, **Megahit** will be used for DNA assembly and **Metabat** will be used for binning.
+
+TODO: Is RNA Assembly needed?? **Trinity**
+
+## Binning quality assessment
+*week 2 and 3*
+**CheckM** will be used for bin quality control and removal of i) contigs marked as outliers based on GC content / coding density / tetranucleotide frequency [11]. 
+
+After the CheckM analysis, bins with >10% contamination will be filtered, nothing else! After the removal bins that still have >10% contamination level will be separated by comparative relative abundance of mean DNA read coverage by sample.
+
+A second run of CheckM analysis will be done on the filtered sequences.
+
+### Annotation
+?
+
+## RNA Mapping
+*week 4*
+**BWA** [12] will be used for DNA & RNA mapping over the metagenomic/metatranscriptomic data. First, all sequences will be merged into a single FASTA file, then BWA will be used to map the reads to bins.
+
+## Phylogeny
+*week 6*
+No idea.
+
+## Extra analysis
+*week 7*
+
+No idea.
 
 # References
 [1] Metabolic Roles Of Uncultivated Bacterioplankton Lineages in the Northern Gulf Of Mexico "dead Zone"
@@ -80,3 +109,5 @@ J Thrash-Kiley Seitz-Brett Baker-Ben Temperton-Lauren Gillies-Nancy Rabalais-Ber
 [9] ORF http://bioweb.uwlax.edu/GenWeb/Molecular/Seq_Anal/Translation/translation.html
 
 [10] https://i.cs.hku.hk/~alse/hkubrg/projects/idba_ud/
+
+[11] https://www.mun.ca/biology/scarr/Tetranucleotide_Hypothesis.html
