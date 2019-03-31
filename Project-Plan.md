@@ -34,7 +34,7 @@ Automated DNA sequencers occasionally produce poor quality reads, particularly n
 Since DNA sequencers produce poor quality reads particularly near the sequencing primer site, and toward the end of longer sequence runs [4], a simple gene find will be done using **EMBOSS: getorf**. Then the poor quality sites will be compared to the locations of promoters. [9]
 
 
-## Assembly and binning
+## 2. Assembly and binning
 *week 1 and 2*
 
 ### Assembly
@@ -64,7 +64,7 @@ Alternatively, **Megahit** will be used for DNA assembly and **Metabat** will be
 
 TODO: Is RNA Assembly needed?? **Trinity**
 
-## Binning quality assessment
+## 3. Binning quality assessment
 *week 2 and 3*
 **CheckM** will be used for bin quality control and removal of i) contigs marked as outliers based on GC content / coding density / tetranucleotide frequency [11]. 
 
@@ -75,15 +75,15 @@ A second run of CheckM analysis will be done on the filtered sequences.
 ### Annotation
 ?
 
-## RNA Mapping
+## 4. RNA Mapping
 *week 4*
 **BWA** [12] will be used for DNA & RNA mapping over the metagenomic/metatranscriptomic data. First, all sequences will be merged into a single FASTA file, then BWA will be used to map the reads to bins.
 
-## Phylogeny
+## 5. Phylogeny
 *week 6*
 No idea.
 
-## Extra analysis
+## 6. Extra analysis
 *week 7*
 
 No idea.
