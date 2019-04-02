@@ -75,15 +75,25 @@ A second run of CheckM analysis will be done on the filtered sequences.
 ### Annotation
 ?
 
-## 4. RNA Mapping
+# Binning (version 300?)
+
+## Ribosomal protein tree
+Since in the paper they've assigned taxonomic groups using a phylogeny constructed over ribosomal sequences, we'll do that too.
+
+- *Phylosift: 
+- *BMGE: to trim 
+
+## 4.
+
+## 5. RNA Mapping
 *week 4*
 **BWA** [12] will be used for DNA & RNA mapping over the metagenomic/metatranscriptomic data. First, all sequences will be merged into a single FASTA file, then BWA will be used to map the reads to bins.
 
-## 5. Phylogeny
+## 6. Phylogeny
 *week 6*
 No idea.
 
-## 6. Extra analysis
+## 7. Extra analysis
 *week 7*
 
 No idea.
