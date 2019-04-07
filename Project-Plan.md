@@ -63,10 +63,11 @@ If needed, **Quast** will be used for further quality check.
 
 
 ## 3. RNA Mapping
-**BWA** [] will be used for RNA mapping.
+
 
 ## 4. Phylogeny
-**Phyloplhan**
+**BWA** [] will be used for alignment. 
+**Phyloplhan** will be used for phylogeny construction. If possible, phylogeny will be compared with evolutionary evidence.
 
 ## 5. Extra analysis
 
