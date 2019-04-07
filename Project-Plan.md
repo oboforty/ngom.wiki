@@ -25,16 +25,16 @@ The methods were chosen to follow the original paper's methods as closely as pos
 ## 1. Preprocessing the data and pre-analysis
 *(week 1)*
 
-### Looking at and poking the data
+### 1.1 Looking at and poking the data
 
-### Quality check & Trimming
+### 1.2 Quality check & Trimming
 An analysis in **FastQC** will be done to check the quality of the reads. The trimming will be done by Trimmomatic [14], trying with equivalent parameters from Scythe [6] and Sickle [7], which were used in the paper for trimming. The DNA reads are already trimmed, but a FastQC quality check will be done on them. Once FastQC confirms a high-enough quality, the parameters for Trimmomatic will be saved and I'll move on to the assembly of the DNA reads.
 
 Automated DNA sequencers occasionally produce poor quality reads, particularly near the sequencing primer site, and toward the end of longer sequence runs. [2][3][5]
 
 
 
-### Assembly
+## 2. Assembly
 **MegaHit** [15] ( De Bruijn Graph assembly) will be used for assembly. 
 
 * The original assembly was done using IDBA-UD [10] at SuperMikeII cluster in Louisiana State University with 1TB RAM and 40-cores.
@@ -43,9 +43,32 @@ Automated DNA sequencers occasionally produce poor quality reads, particularly n
 **settings:** `-mink 65 -maxk 105 -step 10 -pre_correction -seed_kmer 55`
 The same settigns will be used for MegaHit as well.
 
-### Binning
+## 2. Binning
+
+### 2.1 Binning
+**Metabat** [16] will be used for binning.
+
+### 2.2. Quality check of binning
+**CheckM** [] will be used to check the quality of the binning process. **GC content** will be measured over all samples and will be compared with identified species/groups + will be compared to the overall GC content of the assembled reads.
+
+### 2.3 Annotation
+**Prokka** [17] will be used for annotating prokaryote genes. Prokka is an automated tool that identifies genes and annotates them using BLAST lookups. Unidentified genes or parts will be investigated, extra BLAST lookups will be done.
+**getorf** [] will be also used to find gene parts. 
+
+### 2.4 Annotation and binning quality check
+Finally, **GC content** analysis will be done for each identified gene to see if they change a lot. The results will be judged based on biological evidence (e.g. if GC is not supposed to change within genes in the same group, then it indicates a re-run of the binning process).
+
+### 2.5* Additional quality check
+If needed, **Quast** will be used for further quality check.
 
 
+## 3. RNA Mapping
+**BWA** [] will be used for RNA mapping.
+
+## 4. Phylogeny
+**Phyloplhan**
+
+## 5. Extra analysis
 
 # References
 [1] Metabolic Roles Of Uncultivated Bacterioplankton Lineages in the Northern Gulf Of Mexico "dead Zone"
@@ -78,3 +101,5 @@ J Thrash-Kiley Seitz-Brett Baker-Ben Temperton-Lauren Gillies-Nancy Rabalais-Ber
 [14] http://www.usadellab.org/cms/?page=trimmomatic
 
 [15] https://github.com/voutcn/megahit
+
+[16] 
