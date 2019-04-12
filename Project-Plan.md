@@ -43,6 +43,11 @@ Automated DNA sequencers occasionally produce poor quality reads, particularly n
 **settings:** `-mink 65 -maxk 105 -step 10 -pre_correction -seed_kmer 55`
 The same settigns will be used for MegaHit as well.
 
+Assemblies will be compared with the results of the paper. The number and length of contigs will be compared with the contigs described in the paper:
+
+### 2.2 Check lengths and numbers
+"The primary assembly utilized all reads and produced 28,080 contigs 3 kbp totaling 217,715,956 bp. Of these, 303 contigs were over 50 kbp, 72 were over 100 kbp, and the largest contig was just under 495 kbp"
+
 ## 2. Binning
 
 ### 2.1 Binning
@@ -59,7 +64,10 @@ The same settigns will be used for MegaHit as well.
 Finally, **GC content** analysis will be done for each identified gene to see if they change a lot. The results will be judged based on biological evidence (e.g. if GC is not supposed to change within genes in the same group, then it indicates a re-run of the binning process).
 
 ### 2.5* Additional quality check
-If needed, **Quast** will be used for further quality check.
+If needed, **Quast**/**MetaQuast** will be used for further quality check.
+
+A quick and simple check (similar to the one done with assemblies) with length and number will be compared to the papers' results:
+"Binning produced 76 genomes, of which 20 genomes were assigned to lineages with uncultivated representatives using CheckM, ribosomal protein trees, and 16S rRNA gene sequences (below)"
 
 
 ## 3. RNA Mapping
