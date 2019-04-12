@@ -11,6 +11,5 @@ This page is just a drop-in page for interpreting the results.
 | Contigs over 100kBP | 72 | 14 | 2 | 12 |
 | Max contig length | 495 kbp |   | 128,464 bp | 173,476 bp |
 
-
-  
+To check if this could be improved, I'll merge the two samples and re-run the assembly and see how it affects.
 
