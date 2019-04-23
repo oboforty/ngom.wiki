@@ -29,20 +29,20 @@ Identified phylums:
 | Gaiella_occulta | 	Actinobacteria |  |  | 
 | Geoalkalibacter_ferrihydriticus_DSM_17813 | 	Proteobacteria |  |  | 
 | Gimesia_maris | Planctomycetes |  |  | 
-| Ilumatobacter_fluminis |  |  |  | 
-| Ilumatobacter_nonamiensis_YM16-303 |  |  |  | 
-| Leisingera_methylohalidivorans_DSM_14336 |  |  |  | 
-| Luminiphilus_syltensis_NOR5-1B |  |  |  | 
-| Nitrospina_sp._SCGC_AAA288-L16 |  |  |  | 
-| Oceanicola_granulosus_HTCC2516 |  |  |  | 
-| Photobacterium_halotolerans |  |  |  | 
-| Planctomyces_maris_DSM_8797 |  |  |  | 
-| Psychroserpens_sp._PAMC_27130 |  |  |  | 
-| Rhodobacteraceae_bacterium_HIMB11 |  |  |  | 
-| Shewanella_amazonensis_SB2B |  |  |  | 
+| Ilumatobacter_fluminis | Actinobacteria |  |  | 
+| Ilumatobacter_nonamiensis_YM16-303 | Actinobacteria |  |  | 
+| Leisingera_methylohalidivorans_DSM_14336 | Proteobacteria |  |  | 
+| Luminiphilus_syltensis_NOR5-1B | Proteobacteria |  |  | 
+| Nitrospina_sp._SCGC_AAA288-L16 | Nitrospina |  |  | 
+| Oceanicola_granulosus_HTCC2516 | Proteobacteria |  |  | 
+| Photobacterium_halotolerans | Proteobacteria |  |  | 
+| Planctomyces_maris_DSM_8797 | Planctomycetes |  |  | 
+| Psychroserpens_sp._PAMC_27130 | Bacteroidetes |  |  | 
+| Rhodobacteraceae_bacterium_HIMB11 | 	Proteobacteria |  |  | 
+| Shewanella_amazonensis_SB2B | Proteobacteria |  |  | 
 | Spongiibacter_tropicus_DSM_19543 |  |  |  | 
-| Synechococcus_sp._KORDI-49 |  |  |  | 
-| Syntrophus_aciditrophicus |  |  |  | 
-| Thioalkalivibrio_thiocyanodenitrificans_ARhD_1 |  |  |  | 
-| Vibrio_proteolyticus_NBRC_13287 |  |  |  | 
-| gamma_proteobacterium_SCGC_AB-629-P17 |  |  |  | 
+| Synechococcus_sp._KORDI-49 | Cyanobacteria |  |  | 
+| Syntrophus_aciditrophicus | Proteobacteria |  |  | 
+| Thioalkalivibrio_thiocyanodenitrificans_ARhD_1 | 	Proteobacteria |  |  | 
+| Vibrio_proteolyticus_NBRC_13287 | Proteobacteria  |  |  | 
+| gamma_proteobacterium_SCGC_AB-629-P17 | Proteobacteria  |  |  | 
