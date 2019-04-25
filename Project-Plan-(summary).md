@@ -18,5 +18,4 @@ Several attempts will be made here:
 
 Finally a consensus of all successful methods will be made to reconstruct the taxonomies.
 
-# Annotation
-1. **Prokka:** to annotate
+# RNA Mapping and expression levels
