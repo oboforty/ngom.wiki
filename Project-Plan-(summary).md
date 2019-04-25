@@ -9,11 +9,14 @@
 3. **Metabat2:** binning
 4. **CheckM:** quality check and modification of binnings
 
-# Taxonomy & Phylogenetic reconstruction
-1. **search_16S:** identify 16S rna-genes in binnings
-2. **BLAST:** identify taxonomy based on 16S
-3. **PhyloPhlAn:** identify taxonomy based on binnings
-4. consensus between 16S method and PhyloPhlAn method
+# Annotation & Phylogenetic reconstruction for taxonomy
+Several attempts will be made here:
+* **Prokka** will be used to annotate the genomes and **PhyloPhlAn**. Perhaps a **BLAST** on 16S and 18S will be made. (if they were identified by Prokka for most sequences).
+* **BLAST** search will be done on all sequences of all binnings individually.
+* **search_16S** and will be used for OTU picking and a **BLAST** search on 16S sequences will be tried to identify the species.
+* **SortMeRNA** will be used for OTU picking
+
+Finally a consensus of all successful methods will be made to reconstruct the taxonomies.
 
 # Annotation
 1. **Prokka:** to annotate
