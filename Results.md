@@ -59,6 +59,42 @@ Using the reconstructed anaerobic respiratory pathways from the original paper (
 | Phosphate response regulator | alkaline phosphatase | PhoA | 0 | 0 | 0 |
 | Phosphate response regulator | alkaline phosphatase D | PhoD | 0 | 0 | 0 |
 
+Here's blabla
+
+| Gene | Taxonomy | Found in bins |
+|---|---|---|
+| 5%2C10-methylenetetrahydrofolate reductase |   | [ 1  3  4  5  8  9 12 14 18 19 21 23 26 27] |
+| 5-methyltetrahydrofolate:corrinoid/iron-sulfur protein co-methyltransferase |   | [ 8 13 17 21] |
+| Alkanesulfonate monooxygenase |   | [20] |
+| Bifunctional protein FolD protein |   | [ 1  2  3  4  9 10 11 12 13 14 15 17 19 21 23 24 26 27] |
+| Caffeine dehydrogenase subunit alpha |   | [15] |
+| CheY-P phosphatase CheC |   | [19] |
+| Chemoreceptor glutamine deamidase CheD |   | [1] |
+| Chemotaxis protein CheA |   | [ 1  3  8 19 21] |
+| Chemotaxis protein CheY |   | [ 1  2  8 14 19] |
+| Chemotaxis protein CheY  |   | [ 9 19] |
+| Chemotaxis protein methyltransferase |   | [1 3] |
+| Chemotaxis protein methyltransferase Cher2 |   | [ 1  3 19] |
+| Chemotaxis response regulator protein-glutamate methylesterase |   | [1 3] |
+| Cysteine synthase |   | [12 27] |
+| Cysteine synthase B |   | [ 5  9 13 19 20 23] |
+| Formate--tetrahydrofolate ligase |   | [ 2 13 17 21 26] |
+| Hydroxylamine oxidoreductase |   | [23 27] |
+| Methyl-accepting chemotaxis protein 4 |   | [ 3  9 19] |
+| Methyl-accepting chemotaxis protein McpB |   | [1] |
+| Methyl-accepting chemotaxis protein McpC |   | [ 3 17] |
+| Methyl-accepting chemotaxis protein McpH |   | [1] |
+| Methyl-accepting chemotaxis protein McpQ |   | [ 1 19 21] |
+| Methyl-accepting chemotaxis protein McpS |   | [3] |
+| Methyl-accepting chemotaxis protein McpU |   | [1] |
+| Nitrate reductase |   | [13] |
+| Nitric oxide reductase subunit B |   | [23] |
+| Nitrous-oxide reductase |   | [ 5 23] |
+| O-phosphoserine sulfhydrylase |   | [ 4 18 22 24] |
+| Phosphoadenosine phosphosulfate reductase |   | [1 3] |
+| Sulfide dehydrogenase [flavocytochrome c] flavoprotein chain |   | [ 1  3 13 18 23] |
+| Thioredoxin-dependent 5'-adenylylsulfate reductase |   | [14 19] |
+
 
 # RNA mappings per bin
 | #Bin | Taxonomy | Genes found in RNA reads |
