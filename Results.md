@@ -31,7 +31,7 @@
 # Anaerobic pathway discovery
 Using the reconstructed anaerobic respiratory pathways from the original paper (Table S1), I filtered out the enzymes involved in these pathways from the RNA mapping. The following genes were found:
 
-| Pathway | Gene(s) | Total number found | RNA count site 137 | RNA count site 139 | Found in bins |
+| Pathway | Prot ID | Gene(s) | Total number found | RNA count site 137 | RNA count site 139 | Found in bins |
 |---|---|---|---|---|---|
 | Sulfur Metabolism | PAPS/Sat | 3'-phosphoadenosine 5'-phosphosulfate synthase | 0 | 0 | 0 |  |
 | Sulfur Metabolism | cysH | phosphoadenosine phosphosulfate reductase | 96 | 18 | 4 |  |
