@@ -26,3 +26,12 @@
 | 25 |  | 30 |
 | 26 |  | 374 |
 | 27 |  | 1064 |
+
+
+# Anaerobic pathway discovery
+Using the reconstructed anaerobic respiratory pathways from the original paper (Table S1), I filtered out the enzymes involved in these pathways from the RNA mapping. The following genes were found:
+
+| Pathway | Gene(s) | Total number found | Found in bins |
+|---|---|---|---|
+|  |  |  |  |
+
