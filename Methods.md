@@ -9,7 +9,7 @@ Binning of the assembly were made using Metabat2 and found 27 bins that were con
 The modified binnings were annotated using Prokka using parameters `--addgenes --metagenome`. Many regions were identified as proteins, albeit their true identity could not be revealed and were labeled as 'Hypothetical proteins'. These could be proteins that were not yet revealed by research and therefore are unknown to biology, or their full information were lost during sequencing or assembly. Perhaps more elaborate tools or manual curation could reveal their identity.
 
 # RNA Mapping and counting
-RNA reads were not trimmed initially, so they were quality checked with FastQC and trimmed using Trimmomatic, improving their quality scores significantly. Then both RNA reads then were individually aligned to all the DNA bins using BWA. The alignments were counted using htseq. This showed RNA expressions per 
+RNA reads were not trimmed initially, so they were quality checked with FastQC and trimmed using Trimmomatic, improving their quality scores significantly. Then both RNA reads then were individually aligned to all the DNA bins using BWA. The alignments were counted using htseq with parameters `-f bam -r pos -t CDS -i ID --stranded=no`. This showed RNA expressions per each bin per each site the RNA samples were taken from.
 
 # Combining everything together
 Finally using a custom python script saved the annotated genes, the RNA counts for both sites and the bins ID in the form of a csv file (counts_both.csv). This csv file was used for later analysis that can be viewed in the [Results page](https://github.com/oboforty/ngom/wiki/Results).
