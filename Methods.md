@@ -11,5 +11,8 @@ The modified binnings were annotated using Prokka using parameters `--addgenes -
 # RNA Mapping and counting
 RNA reads were not trimmed initially, so they were quality checked with FastQC and trimmed using Trimmomatic, improving their quality scores significantly. Then both RNA reads then were individually aligned to all the DNA bins using BWA. The alignments were counted using htseq with parameters `-f bam -r pos -t CDS -i ID --stranded=no`. This showed RNA expressions per each bin per each site the RNA samples were taken from.
 
+# Phylogenic analysis and taxonomy assignment
+The bins were put into a tree of life of bacteria using Phylophlan. Then, using a python script subtrees of the bins and their neighboring taxa were separated (several trees contained more than 1 bin, or in other words similar bins were clustered together by the script). The same script renamed the nodes of known species to their appropriate taxonomic levels (species / genus / family / order). This way I was able to manually assign a taxonomy level for each bin based on a consensus of the taxonomy of sister clades.
+
 # Combining everything together
 Finally using a custom python script saved the annotated genes, the RNA counts for both sites and the bins ID in the form of a csv file (counts_both.csv). This csv file was used for later analysis that can be viewed in the [Results page](https://github.com/oboforty/ngom/wiki/Results).
