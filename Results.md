@@ -79,7 +79,7 @@ The below table shows the same anaerobic pathway genes and the bins they were fo
 
 
 # RNA mappings per bin
-The below table shows the total number of genes with RNA reads for each bin. This shows the correlation of bin completeness/contamination and number of genes found. Bins 6, 7 and 16 were archaea and were excluded from the analysis.
+The below table shows the total number of genes with RNA reads for each bin. The quality of completeness/contamination is also portrayed for comparison. Bins 6, 7 and 16 were archaea and were excluded from the analysis.
 
 | #Bin | Taxonomy | Genes found in RNA reads | Completeness | Contamination |
 |---|---|---|---|---|
