@@ -1,3 +1,8 @@
+# Sample Acc numbers & locations
+* DNA: D1  SRR4342129,  D3  SRR4342133
+* RNA: D1  SRR4342137, D3  SRR4342139
+* Locations: D1  28.9833 -90.8333 | D3  28.7167 -90.8333
+
 # Anaerobic pathway discovery
 Using the reconstructed anaerobic respiratory pathways from the original paper (Table S1), I filtered out the enzymes involved in these pathways from the RNA mapping. The following genes and expression levels were found:
 
