@@ -1,0 +1,2 @@
+# Assembly and binning
+Both DNA samples were quality checked with FastQC and seemed to have a satisfactory level, which was expected because of the DNA being already trimmed beforehand. The paired DNA reads for both samples were merged and the assembly was done on the combined dataset. This was done, because I was only interested in finding the genes, and considered the two sites in NGOM area as one homologous one.
