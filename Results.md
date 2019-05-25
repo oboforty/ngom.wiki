@@ -1,7 +1,5 @@
-
-
 # Anaerobic pathway discovery
-Using the reconstructed anaerobic respiratory pathways from the original paper (Table S1), I filtered out the enzymes involved in these pathways from the RNA mapping. The following genes were found:
+Using the reconstructed anaerobic respiratory pathways from the original paper (Table S1), I filtered out the enzymes involved in these pathways from the RNA mapping. The following genes and expression levels were found:
 
 | Pathway | Gene(s) | Prot ID | Annotations found | RNA count site 137 | RNA count site 139 |
 |---|---|---|---|---|---|
@@ -40,26 +38,10 @@ Using the reconstructed anaerobic respiratory pathways from the original paper (
 | Wood-Ljungdahl Pathway | methylenetetrahydrofolate reductase (NADPH)  | metF | 60 | 12 | 30 |
 | Wood-Ljungdahl Pathway | 5-methyltetrahydrofolate corrinoid/iron sulfur protein methyltransferase | acsE | 24 | 10 | 18 |
 | Wood-Ljungdahl Pathway | acetyl-CoA synthase | acsB | 0 | 0 | 0 |
-| Chemotaxis | methyl-accepting chemotaxis protein | mcp | 64 | 18 | 36 |
-| Chemotaxis | sensor kinase CheA  | cheA | 28 | 12 | 36 |
-| Chemotaxis | purine-binding chemotaxis protein CheW | chW | 0 | 0 | 0 |
-| Chemotaxis | response regulator CheV | cheV | 0 | 0 | 0 |
-| Chemotaxis | response regulator CheB  | cheB | 24 | 0 | 6 |
-| Chemotaxis | chemotaxis protein methyltransferase CheR | cheR | 24 | 4 | 2 |
-| Chemotaxis | response regulator CheY | cheY | 44 | 0 | 14 |
-| Chemotaxis | chemotaxis protein CheC | cheC | 4 | 0 | 0 |
-| Chemotaxis | chemotaxis protein CheX | chex | 0 | 0 | 0 |
-| Chemotaxis | chemotaxis protein CheD | cheD | 8 | 0 | 0 |
-| Phosphate response regulator | sensor histidine kinase SenX3  | SenX3 | 0 | 0 | 0 |
-| Phosphate response regulator | phosphate regulon sensor histidine kinase PhoR | PhoR | 0 | 0 | 0 |
-| Phosphate response regulator | response regulator RegX3 | RegX3 | 0 | 0 | 0 |
-| Phosphate response regulator | phosphate regulon response regulator PhoB | PhoB | 0 | 0 | 0 |
-| Phosphate response regulator | alkaline phosphatase synthesis response regulator PhoP | PhoP | 0 | 0 | 0 |
-| Phosphate response regulator | phosphate transport system substrate-binding protein | PstS | 0 | 0 | 0 |
-| Phosphate response regulator | alkaline phosphatase | PhoA | 0 | 0 | 0 |
-| Phosphate response regulator | alkaline phosphatase D | PhoD | 0 | 0 | 0 |
 
-Here's blabla
+Moreover, several other well known pathways were found in abundance of expression levels. Such examples include aerobic respiration, chemotaxis, and various signaling pathways. It seems from the above table that anaerobic respiration has an importance in these species found in the NGOM area.\
+
+The below table shows the same anaerobic pathway genes and the bins they were found in with at least minimal count of expression.
 
 | Gene | Found in bins |
 |---|---|
