@@ -3,6 +3,7 @@ Both DNA samples were quality checked with FastQC and seemed to have a satisfact
 Assembly of the combined paired-end DNA was done using Megahit with the following parameters: `--kmin-1pass --k-min 65 --k-max 105 --k-step 10`. Megahit tries assembly with an increasing length of kmers (65 to 105). The final contigs were quality checked using Metaquast.
 
 An itermediate assembly was also done using each separate DNA samples. The below table shows statistics of both samples, as well as for the combined assembly:
+
 | Result | In paper | Combined | Total | SRR4342129 | SRR4342133 |
 |---|---|---|---|---|---|
 | Contigs |   | 336,045 | 319,948 | 159,945 | 160,003 |
