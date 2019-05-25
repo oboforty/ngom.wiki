@@ -4,7 +4,7 @@ Assembly of the combined paired-end DNA was done using Megahit with the followin
 
 An itermediate assembly was also done using each separate DNA samples. The below table shows statistics of both samples, as well as for the combined assembly:
 
-| Result | In paper | Combined | Total | SRR4342129 | SRR4342133 |
+| Result | In paper | Combined samples | Sum of samples | sample SRR4342129 | sample SRR4342133 |
 |---|---|---|---|---|---|
 | Contigs |   | 336,045 | 319,948 | 159,945 | 160,003 |
 | Total assembly length | 217 Mbp | 278 Mbp  | 262 Mbp  | 118 Mbp | 143 Mbp |
