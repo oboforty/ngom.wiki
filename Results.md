@@ -43,6 +43,8 @@ Using the reconstructed anaerobic respiratory pathways from the original paper (
 | Wood-Ljungdahl Pathway | methylenetetrahydrofolate reductase (NADPH)  | metF | 60 | 12 | 30 |
 | Wood-Ljungdahl Pathway | 5-methyltetrahydrofolate corrinoid/iron sulfur protein methyltransferase | acsE | 24 | 10 | 18 |
 | Wood-Ljungdahl Pathway | acetyl-CoA synthase | acsB | 0 | 0 | 0 |
+| Wood-Ljungdahl Pathway | lipoprotein-releasing system permease protein | LolC/LolE | 0 | 0 | 0 |
+| Wood-Ljungdahl Pathway | lipoprotein-releasing system ATP-binding protein | LolD | 0 | 0 | 0 |
 | Chemotaxis | methyl-accepting chemotaxis protein | mcp | 64 | 18 | 36 |
 | Chemotaxis | sensor kinase CheA  | cheA | 28 | 12 | 36 |
 | Chemotaxis | purine-binding chemotaxis protein CheW | chW | 0 | 0 | 0 |
