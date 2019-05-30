@@ -14,7 +14,7 @@ An itermediate assembly was also done using each separate DNA samples. The below
 | Max contig length | | 495 kbp | 256 kbp | 128 kbp | 173 kbp |
 
 QUAST assembly result:
-|  Genome | # fragments | Length, bp | # assemblies | Mean genome fraction, % | # misassembled blocks 
+|  Genome | # fragments | Length, bp | # assemblies | Mean genome fraction, % | # misassembled blocks |
 |---|---|---|---|---|---|
 | Aminobacter sp. J41 | 113 | 4 234 633 | 1 | 0.007 | 0 |
 | Chromatocurvus halotolerans | 45  | 3 910 325 | 1 | 0.031 | 2 |
