@@ -13,6 +13,33 @@ An itermediate assembly was also done using each separate DNA samples. The below
 | Contigs over 100kBP | 72 | 11 | 14 | 2 | 12 |
 | Max contig length | | 495 kbp | 256 kbp | 128 kbp | 173 kbp |
 
+QUAST assembly result:
+|  Genome | # fragments | Length, bp | # assemblies | Mean genome fraction, % | # misassembled blocks 
+|---|---|---|---|---|---|
+| Aminobacter sp. J41 | 113 | 4 234 633 | 1 | 0.007 | 0 |
+| Chromatocurvus halotolerans | 45  | 3 910 325 | 1 | 0.031 | 2 |
+| Coraliomargarita akajimensis DSM 45221  | 1 | 3 750 771 | 1 | 0.007 | 0 |
+| Flavobacterium subsaxonicum WB 4.1-42 DSM 21790 | 19  | 4 638 566 | 1 | 0.01  | 0 |
+| Gaiella occulta | 34  | 3 028 529 | 1 | 0.022 | 0 |
+| Geoalkalibacter ferrihydriticus DSM 17813 | 23  | 3 839 692 | 1 | 0.009 | 0 |
+| Gimesia maris | 125 | 7 777 997 | 1 | 0.002 | 0 |
+| Ilumatobacter fluminis  | 1 | 4 775 416 | 1 | 0.048 | 2 |
+| Ilumatobacter nonamiensis YM16-303  | 399 | 4 282 232 | 1 | 0.059 | 0 |
+| Leisingera methylohalidivorans DSM 14336  | 3 | 4 650 996 | 1 | 0.232 | 3 |
+| Luminiphilus syltensis NOR5-1B  | 1 | 3 261 541 | 1 | 0.164 | 4 |
+| Nitrospina sp. SCGC AAA288-L16  | 136 | 2 077 614 | 1 | 0.055 | 0 |
+| Oceanicola granulosus HTCC2516  | 9 | 4 053 139 | 1 | 0.079 | 0 |
+| Planctomyces maris DSM 8797 | 125 | 7 777 997 | 1 | 0.002 | 0 |
+| Psychroserpens sp. PAMC 27130 | 62  | 3 633 537 | 1 | 0.043 | 0 |
+| Rhodobacteraceae bacterium HIMB11 | 34  | 3 098 747 | 1 | 0.179 | 4 |
+| Shewanella amazonensis SB2B | 1 | 4 306 142 | 1 | 0.088 | 1 |
+| Spongiibacter tropicus DSM 19543  | 7 | 3 947 342 | 1 | 0.006 | 0 |
+| Synechococcus sp. KORDI-49  | 1 | 2 585 813 | 1 | 1.423 | 2 |
+| Syntrophus aciditrophicus | 1 | 3 179 300 | 1 | 0.005 | 0 |
+| Thioalkalivibrio thiocyanodenitrificans ARhD 1  | 3 | 3 746 647 | 1 | 0.025 | 0 |
+| Vibrio proteolyticus NBRC 13287 | 50  | 4 745 539 | 1 | 0.061 | 1 |
+| gamma proteobacterium SCGC AB-629-P17 | 70  | 1 424 092 | 1 | 0.44  | 1 |
+
 
 
 # Binnings
