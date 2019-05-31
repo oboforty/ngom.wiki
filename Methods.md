@@ -44,7 +44,39 @@ QUAST assembly result:
 
 
 # Binnings
-Binning of the assembly were made using Metabat2 and found 27 bins that were considered to be different taxa for the rest of the research. Bins were quality checked and modified using CheckM, which produced slightly improved levels of completeness and contamination. Bins 3, 23, 12, 19, and 5 had a high level of completeness with a minimal or no amount of contamination after the modification (see table 1.). 3 bins were identified as archaea and these were ignored in later steps. Bins with less satisfying levels of completeness and contamination were not excluded from later steps, however they enjoyed less focus of interests in the interpretation of the results.
+Binning of the assembly were made using Metabat2 and found 27 bins that were considered to be different taxa for the rest of the research. Bins were quality checked and modified using CheckM, which produced slightly improved levels of completeness and contamination. Bins 3, 23, 12, 19, and 5 had a high level of completeness with a minimal or no amount of contamination after the modification (see table 1.). 3 bins were identified as archaea and these were ignored in later steps. Bins with less satisfying levels of completeness and contamination were not excluded from later steps, however they enjoyed less focus of interests in the interpretation of the results.\
+
+## Modified bin quality:
+
+| Bin Id | Marker lineage | # genomes | # markers | # marker sets | 0 | 1 | 2 | 3 | 4 | 5+ | Completeness | Contamination | Strain heterogeneity |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  modified_binning_3 | k__Bacteria (UID2565) | 2921 | 142 | 87 | 3 | 138 | 1 | 0 | 0 | 0 | 97.63 | 1.15 | 0.00 |
+|  modified_binning_23 | c__Gammaproteobacteria (UID4274) | 112 | 577 | 287 | 69 | 504 | 4 | 0 | 0 | 0 | 95.78 | 1.05 | 0.00 |
+|  modified_binning_12 | k__Bacteria (UID2495) | 2993 | 147 | 91 | 19 | 128 | 0 | 0 | 0 | 0 | 82.42 | 0.00 | 0.00 |
+|  modified_binning_19 | k__Bacteria (UID3187) | 2258 | 188 | 117 | 25 | 159 | 4 | 0 | 0 | 0 | 81.52 | 2.56 | 0.00 |
+|  modified_binning_5 | k__Bacteria (UID2495) | 2993 | 147 | 91 | 35 | 112 | 0 | 0 | 0 | 0 | 77.63 | 0.00 | 0.00 |
+|  modified_binning_22 | k__Bacteria (UID1453) | 901 | 171 | 117 | 10 | 151 | 10 | 0 | 0 | 0 | 94.36 | 3.56 | 30.00 |
+|  modified_binning_20 | k__Bacteria (UID1453) | 901 | 171 | 117 | 65 | 103 | 3 | 0 | 0 | 0 | 55.75 | 1.38 | 0.00 |
+|  modified_binning_11 | p__Cyanobacteria (UID2143) | 129 | 472 | 368 | 325 | 146 | 1 | 0 | 0 | 0 | 28.03 | 0.03 | 0.00 |
+|  modified_binning_10 | k__Bacteria (UID2565) | 2921 | 140 | 85 | 116 | 24 | 0 | 0 | 0 | 0 | 14.05 | 0.00 | 0.00 |         
+|  modified_binning_4 | k__Bacteria (UID1453) | 901 | 171 | 117 | 67 | 101 | 3 | 0 | 0 | 0 | 58.78 | 1.79 | 33.33 |
+|  modified_binning26 | o__Actinomycetales (UID1590) | 562 | 286 | 170 | 169 | 104 | 10 | 3 | 0 | 0 | 36.18 | 3.79 | 21.05 |
+|  modified_binning9 | k__Bacteria (UID3187) | 2258 | 188 | 117 | 43 | 81 | 62 | 2 | 0 | 0 | 74.90 | 39.93 | 13.24 |
+|  modified_binning7 | k__Archaea (UID2) | 207 | 145 | 103 | 22 | 47 | 41 | 24 | 9 | 2 | 82.45 | 77.48 | 35.42 |
+|  modified_binning_6 | k__Archaea (UID2) | 207 | 149 | 107 | 132 | 17 | 0 | 0 | 0 | 0 | 14.02 | 0.00 | 0.00 |
+|  modified_binning16 | k__Archaea (UID2) | 207 | 149 | 107 | 40 | 50 | 53 | 6 | 0 | 0 | 71.18 | 41.13 | 54.93 | 
+|  modified_binning_8 | k__Bacteria (UID3187) | 2258 | 190 | 119 | 97 | 92 | 1 | 0 | 0 | 0 | 50.73 | 0.84 | 100.00 |         
+|  modified_binning1 | k__Bacteria (UID2565) | 2921 | 142 | 87 | 25 | 90 | 27 | 0 | 0 | 0 | 80.75 | 23.20 | 88.89 |
+|  modified_binning_18 | o__Actinomycetales (UID1663) | 488 | 310 | 185 | 79 | 227 | 4 | 0 | 0 | 0 | 72.49 | 1.13 | 100.00 |         
+|  modified_binning_27 | k__Bacteria (UID2495) | 2993 | 147 | 91 | 25 | 118 | 4 | 0 | 0 | 0 | 75.72 | 1.40 | 75.00 |
+|  modified_binning_21 | c__Gammaproteobacteria (UID4267) | 119 | 544 | 284 | 272 | 270 | 2 | 0 | 0 | 0 | 52.56 | 0.53 | 100.00 |         
+|  modified_binning_15 | k__Bacteria (UID1453) | 901 | 171 | 117 | 88 | 74 | 9 | 0 | 0 | 0 | 50.85 | 6.84 | 66.67 |
+|  modified_binning_2 | p__Euryarchaeota (UID3) | 148 | 188 | 125 | 42 | 144 | 2 | 0 | 0 | 0 | 71.60 | 1.60 | 50.00 |
+|  modified_binning_24 | p__Actinobacteria (UID1454) | 732 | 199 | 116 | 60 | 136 | 3 | 0 | 0 | 0 | 61.77 | 0.63 | 66.67 |
+|  modified_binning_17 | f__Rhodobacteraceae (UID3340) | 84 | 568 | 330 | 217 | 345 | 6 | 0 | 0 | 0 | 58.19 | 1.36 | 50.00 |
+|  modified_binning14 | root (UID1) | 5656 | 56 | 24 | 0 | 0 | 0 | 3 | 1 | 52 | 100.00 | 579.51 | 5.57 |
+|  modified_binning13 | root (UID1) | 5656 | 56 | 24 | 0 | 1 | 13 | 33 | 8 | 1 | 100.00 | 184.55 | 54.71 |
+|  modified_binning_25 | root (UID1) | 5656 | 56 | 24 | 56 | 0 | 0 | 0 | 0 | 0 | 0.00 | 0.00 | 0.00 |
 
 # Annotation
 The modified binnings were annotated using Prokka using parameters `--addgenes --metagenome`. Many regions were identified as proteins, albeit their true identity could not be revealed and were labeled as 'Hypothetical proteins'. These could be proteins that were not yet revealed by research and therefore are unknown to biology, or their full information were lost during sequencing or assembly. Perhaps more elaborate tools or manual curation could reveal their identity.\
